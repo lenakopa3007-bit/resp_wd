@@ -1,0 +1,13 @@
+@mixin font_title($fontSize, $linHeight, $fontweight) {
+    font-size: $fontSize;
+    line-height: $linHeight;
+    font-weight: $fontweight;
+}
+
+@mixin mq($bp) {
+    @media screen and (max-width: $bp) { @content; }
+}
+
+
+
+
